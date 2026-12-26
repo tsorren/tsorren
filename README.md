@@ -24,7 +24,10 @@ A technology company with sales and implementation teams had its information sca
 
 Executives now see the stage of every lead, who did what, and which tasks are overdue.
 
-Also at WirData, I designed the hexagonal architecture of two multi-tenant services (IAM and virtualization) in TypeScript, on Kubernetes and Galera.
+## Also at WirData
+
+- I designed the hexagonal architecture of two multi-tenant services (IAM and virtualization) in TypeScript, on Kubernetes and Galera.
+- I deployed the admin stack of the company's hybrid AI platform (LiteLLM, PostgreSQL, and Hermes Agent, with local models served by vLLM), now in internal use.
 
 ## Projects
 
@@ -45,10 +48,9 @@ More university work: [Distributed OS Simulation](https://github.com/tsorren/OS-
 
 ## How I work with AI agents
 
-- I direct **Claude Code** with specs, written rules, automated blocks that stop improper pushes and merges, and an auditor agent with no write access.
+- In the CRM repository, I direct **Claude Code** with specs, written rules, automated blocks that stop improper pushes and merges, and an auditor agent with no write access.
 - I implemented a framework that loads only the context each task needs. I estimate it cuts loaded context by more than 65%.
-- I evaluate the skills I write for agents by comparing results with and without them.
-- I deployed the admin stack of WirData's hybrid AI platform, in internal use: LiteLLM, PostgreSQL, and Hermes Agent, with local models served by vLLM.
+- I evaluated the skills I wrote for agents by comparing results with and without them.
 
 ## Skills
 
